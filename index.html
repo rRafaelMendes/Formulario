@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolvimento Web I</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Gerenciamento de Produtos</h1>
+        <div class="botaosuperior">            
+            <button id="cadastrar">Cadastro</button>
+            <button id="editar">Editar</button>
+            <button id="excluir">Excluir</button>        
+        </div>
+    </header>
+    
+    <h1 class="titulocadastro">Cadastro de Produtos</h1>
+    <form class="container">
+
+
+        <section class="cadastro">
+            <div class="campo-grupo">
+                <label for="nome">Nome do Produto:</label>
+                <input type="text" id="nome" name="nome">
+            </div>
+                
+            <div class="campo-grupo">
+                <label for="categoria">Categoria:</label>
+                <select id="categoria" name="categoria">
+                    <option value="" disabled selected>Selecione uma categoria</option>
+                    <option value="eletronicos">Eletrônicos</option>
+                    <option value="alimentos">Alimentos</option>
+                    <option value="vestuario">Vestuário</option>
+                </select>        
+            </div>            
+        </section>
+
+        <div class="campo-grupo cadastro">
+            <label for="descricao">Descrição:</label>
+            <textarea id="descricao" name="descricao" rows="4"></textarea>
+        </div>
+
+        <div class="detalhes">
+            <div class="campo-grupo">
+                <!--Código de Barras-->
+                <label for="codigodebarras">Código de Barras:</label>
+                <input type="text" placeholder="13 dígitos" id="codigodebarras" name="codigodebarras" maxlength="13">
+                
+                <!--Preço Unitário-->
+                <label for="preco">Preço Unitário (R$):</label>
+                <input type="number" id="preco" name="preco" step="0.01">
+                
+                    <!--Fornecedor-->
+                <label for="fornecedor">Fornecedor:</label>
+                <input type="text" id="fornecedor" name="fornecedor">
+            </div>
+
+            
+            <div class="campo-grupo">
+                <!--Quantidade em Estoque-->
+                <label for="quantidade">Quantidade em Estoque:</label>
+                <input type="text" id="quantidade" name="quantidade" min="0" step="1">
+
+                <!--Data de Validade-->
+            <label for="datadevalidade">Data de Validade:</label>
+            <input type="date" id="datadevalidade" name="datadevalidade">
+
+
+                <!--Imagem do Produto-->
+            <label for="imagemproduto" class="imagem-label">Imagem do Produto:</label>
+            <input type="file" id="imagemproduto" name="imagemproduto" accept="image/*">
+            </div>
+
+        </div>
+        <div class="campo-button">
+            <button type="submit" id="cadastrarproduto">Cadastrar Produto</button> 
+            <button type="reset" id="limparformulario">Limpar Formulário</button>
+        </div>
+
+
+
+    </form>
